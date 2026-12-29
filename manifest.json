@@ -1,0 +1,33 @@
+{
+  id .,
+  name 背股 - 短线复盘记忆,
+  short_name 背股,
+  description A股涨停复盘与股票记忆闪卡工具,
+  start_url .index.html,
+  scope .,
+  display standalone,
+  orientation portrait,
+  background_color #0b0f14,
+  theme_color #0b0f14,
+  lang zh-CN,
+  icons [
+    {
+      src .iconsicon-192.png,
+      sizes 192x192,
+      type imagepng,
+      purpose any
+    },
+    {
+      src .iconsicon-512.png,
+      sizes 512x512,
+      type imagepng,
+      purpose any
+    },
+    {
+      src .iconsicon-512.png,
+      sizes 512x512,
+      type imagepng,
+      purpose maskable
+    }
+  ]
+}
